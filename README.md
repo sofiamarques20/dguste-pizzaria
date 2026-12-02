@@ -1,2 +1,2 @@
 # dguste-pizzaria
-Site oficial da Dguste Pizzaria Artesanal
+Site oficial da Dguste Pizzaria Artesanal (Em andamento)
