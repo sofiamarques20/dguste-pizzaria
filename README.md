@@ -23,8 +23,8 @@ Site oficial da **D'Guste Pizzaria Artesanal**, feito para apresentar a pizzaria
 
 ## 🛠️ Tecnologias
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
 ## 📁 Estrutura do projeto
